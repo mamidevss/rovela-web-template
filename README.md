@@ -1,19 +1,41 @@
-# Rovela
+# Rovela Web Template
 
-A responsive fintech landing page built with React and Vite. The site presents an example digital account, a metal card, and three membership tiers.
+Rovela, React ve Vite ile geliştirilmiş, mobil uyumlu bir fintech tanıtım sitesi şablonudur.
 
-Rovela is a frontend concept. The balances, transactions and support conversation are illustrative.
+[Canlı demo](https://rovela-for-repo.vercel.app/) · [GitHub deposu](https://github.com/mamidevss/rovela-web-template)
 
-## Run locally
+## Projenin amacı
 
-Use Node.js 20.19+ or 22.12+.
+Rovela, bir dijital finans ürününün ziyaretçilere tek sayfada nasıl tanıtılabileceğini gösterir. Sayfa, ziyaretçiyi ürünün sunduğu avantajlardan üyelik seçeneklerine yönlendirir ve sık sorulan sorulara yanıt verir. Düzen, benzer ürün tanıtım siteleri için başlangıç noktası olarak kullanılabilir.
+
+Bu bir ön yüz demosudur. Ekrandaki bakiyeler, işlemler ve destek yazışmaları örnek içeriktir.
+
+## Öne çıkan özellikler
+
+- Mobil ve masaüstü ekranlara uyarlanan sayfa düzeni ve gezinme menüsü
+- Dijital hesap, telefon arayüzü ve metal kart önizlemeleri
+- Standard, Premium ve Platinum üyelik kartları ve detay pencereleri
+- Açılır sık sorulan sorular bölümü
+- WebP görseller ve ertelenmiş görsel yükleme
+
+## Teknolojiler
+
+React, Vite, CSS, Lucide React ve ESLint.
+
+## Yerelde çalıştırma
+
+Node.js 20 kullanıyorsanız sürüm 20.19 veya üzeri gerekir. Node.js 22 ve sonrası için asgari sürüm 22.12’dir.
 
 ```sh
+git clone https://github.com/mamidevss/rovela-web-template.git
+cd rovela-web-template
 npm ci
 npm run dev
 ```
 
-## Build and check
+Tarayıcıda terminalde gösterilen yerel adresi açın.
+
+## Derleme ve önizleme
 
 ```sh
 npm run lint
@@ -21,4 +43,4 @@ npm run build
 npm run preview
 ```
 
-Vite writes the production build to `dist/`.
+Üretim derlemesi `dist/` klasörüne yazılır. `npm run preview` bu derlemeyi yerelde önizler.
